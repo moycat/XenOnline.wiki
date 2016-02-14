@@ -29,7 +29,7 @@ $mo_solution[] 储存已读取的提交数据，下标为字符串提交ID
 
 $mo_solution_failed[] 本次处理过程中提交加载失败（不存在）的标记，下标为字符串提交ID
 
-$mo_now_problem[] 指向当前缓存的提交的引用
+$mo_now_solution[] 指向当前缓存的提交的引用
 
 ## 相关API
 
@@ -79,7 +79,7 @@ $mo_now_problem[] 指向当前缓存的提交的引用
  - `function`mo_get_solution_detail_time($sid = '-1')
  - `function`mo_get_solution_detail_memory($sid = '-1')
 
-自动调用对应的mo_get_problem($pid)函数返回相应字段值。
+自动调用对应的mo_get_solution($pid)函数返回相应字段值。
 
 如果$sid为-1，则返回当前缓存的题目引用$mo_now_solution中对应字段的值，如果缓存提交不存在，返回NULL。
 
