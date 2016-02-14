@@ -1,5 +1,3 @@
-# Problem - 题目
-
 ## 题目相关的数据库表
 
  - mo_judge_problem：题目的基本资料
