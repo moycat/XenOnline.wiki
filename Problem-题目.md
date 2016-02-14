@@ -49,6 +49,8 @@ $mo_now_problem[]      指向当前缓存的题目的引用
 
 加载ID为$pid的题目到$mo_problem数组与$mo_problem_stat数组。先尝试从缓存加载。
 
+从数据库加载时会对extra反序列化。
+
 如果本次过程加载过此题目则直接返回结果。
 
 成功返回True并将$mo_now_problem指向该题目，失败返回False。
