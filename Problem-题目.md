@@ -84,7 +84,7 @@ $mo_now_problem[]      指向当前缓存的题目的引用
  - `function`mo_get_problem_submit($pid = '-1')
  - `function`mo_get_problem_ac($pid = '-1')
 
-自动调用对应的mo_get_problem($pid)函数返回相应字段值。
+自动调用对应的mo_get_problem($category)或mo_get_problem($pid, $category)函数返回相应字段值。
 
 如果$pid为-1，则返回当前缓存的题目引用$mo_now_problem中对应字段的值，如果缓存题目不存在，返回NULL。
 
