@@ -8,3 +8,4 @@
 
 ### [题目 - Problem](https://github.com/moycat/MoyOJ/wiki/Problem-%E9%A2%98%E7%9B%AE)
 ### [评测流程](https://github.com/moycat/MoyOJ/wiki/%E8%AF%84%E6%B5%8B%E6%B5%81%E7%A8%8B)
+### [提交状态码说明](https://github.com/moycat/MoyOJ/wiki/%E6%8F%90%E4%BA%A4%E7%8A%B6%E6%80%81%E7%A0%81%E8%AF%B4%E6%98%8E)
