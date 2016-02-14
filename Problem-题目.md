@@ -63,6 +63,12 @@ $mo_now_problem[]      指向当前缓存的题目的引用
 
 失败将返回NULL。
 
+ - `function`mo_get_problem($category)
+
+返回当前缓存的题目引用$mo_now_problem中$category字段的信息。
+
+如果没有缓存或失败将返回NULL。
+
  - `function`mo_get_problem_id($pid = '-1')
  - `function`mo_get_problem_title($pid = '-1')
  - `function`mo_get_problem_description($pid = '-1')
